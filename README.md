@@ -150,7 +150,7 @@ Hybrid is the strongest retrieval baseline in this run, while Agentic and CRAG s
 
 ## Benchmark Commands
 
-The full command list is kept in `HOTPOT_BENCHMARK_COMMANDS.txt`. A short version is:
+The table above records a 100-query run. The example below uses a 150-query limit for a separate run. Its results may differ. See `HOTPOT_BENCHMARK_COMMANDS.txt` for the full command list:
 
 ```powershell
 conda activate rag-multimodal
